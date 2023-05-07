@@ -1,6 +1,6 @@
 ### Welcome to the CMKsynth wiki!
 
-* CMKSynth architecture provides 2 oscillators producing sin, saw, square, triangle and variable pulse width waves. `poscil` and `vco2` opcodes are used.
+* CMKSynth architecture provides 2 oscillators producing sin, saw, square, triangle and variable pulse width waves. `tablei` opcode reads tables generated with `ftgen` opcode. Variable PW waveforms are generated during performance cycles.
 * Osc 2 can be turned on/off. 
 * Osc 2 can be synced with Osc1. 
 * A noise oscillator with an IIR low pass filter is also available. `noise` opcode is used.
